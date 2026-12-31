@@ -4,11 +4,6 @@ The ADTi 24L V1 is the first generation of ADTi's 24MP APS-C drone/UAV mapping c
 
 Official product page: [https://www.adti.camera/products/adti-24mp-24l-v1-surveyor-lite-drone-mapping-cameras](https://www.adti.camera/products/adti-24mp-24l-v1-surveyor-lite-drone-mapping-cameras)
 
-> This documentation set is prepared from the official ADTi product
-> page above. Anything the page does not state is marked as not
-> specified / to confirm in the specifications — verify against your
-> unit's user manual before integration or flight.
-
 ## Highlights
 
 - 24MP APS-C Sony CMOS sensor
@@ -47,6 +42,3 @@ Video: Cameras whose specifications do not mention RTSP do not support RTSP vide
 - [Camera Assistant software](software/README.md)
 - [Documentation history](CHANGELOG.md)
 
-## Notes
-
-- Trigger wiring/pins, MAVLink/SDK, lens options and Camera Assistant support are not specified on the page; feature-list size (73 × 62 × 33.5 mm) differs slightly from the physical-parameters size (7.3 × 6.2 × 3.6 cm).
