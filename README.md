@@ -28,6 +28,16 @@ supply or the aircraft power system. Recommended shutter interval:
 
 The official page states compatibility with PPK/RTK GNSS modules such as Emlid Reach. It does not state direct real-time EXIF geotagging; plan on a PPK/RTK workflow unless ADTi confirms otherwise.
 
+## Trigger and parameter settings
+
+- PWM triggering via an ADTi PWM module
+- GPIO triggering directly from the flight controller
+- No MAVLink serial triggering
+
+Set parameters with the buttons on the ADTi control screen.
+
+Video: Cameras whose specifications do not mention RTSP do not support RTSP video preview in any software.
+
 ## Documentation
 
 - [Specifications](specifications/adti-24l-v1-specifications.md)
